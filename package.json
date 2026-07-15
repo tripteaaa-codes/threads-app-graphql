@@ -1,0 +1,21 @@
+{
+  "name": "thread-app-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "build/index.js",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsc-watch --onSuccess \"npm start\""
+  },
+  "devDependencies": {
+    "tsc-watch": "^7.2.1",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@apollo/server": "4",
+    "express": "4",
+    "graphql": "^17.0.2"
+  }
+}
