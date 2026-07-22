@@ -1,4 +1,4 @@
-// {
+// 
 //   // Visit https://aka.ms/tsconfig to read more about this file
 //   "compilerOptions": {
 //     // File Layout
@@ -53,14 +53,19 @@
     "moduleResolution": "NodeNext",
 
     "types": ["node"],
-
     "strict": true,
     "esModuleInterop": true,
 
     "sourceMap": true,
-    "declaration": true,
-    "declarationMap": true,
+    "declaration": false,
+    "declarationMap": false,
 
     "skipLibCheck": true
-  }
+  },
+  "include": ["src/**/*"],
+  "exclude": [
+    "node_modules",
+    "build",
+    "prisma.config.ts"
+  ]
 }

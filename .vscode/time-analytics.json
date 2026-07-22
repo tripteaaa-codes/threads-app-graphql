@@ -1,13 +1,65 @@
 {
   "version": "1.0",
   "project": {
-    "totalFocusTime": 274694,
-    "totalActiveTime": 1112
+    "totalFocusTime": 7696835,
+    "totalActiveTime": 462980
   },
   "files": {
     "docker-compose.yml": {
-      "pending": 1112,
-      "focus": 368931
+      "pending": 3396,
+      "focus": 667077
+    },
+    "package.json": {
+      "pending": 3545,
+      "focus": 398154
+    },
+    "prisma/schema.prisma": {
+      "pending": 138641,
+      "focus": 1261564
+    },
+    ".env": {
+      "pending": 20623,
+      "focus": 238796
+    },
+    "src/index.ts": {
+      "pending": 290189,
+      "focus": 1313663
+    },
+    "tsconfig.json": {
+      "pending": 3535,
+      "focus": 623261
+    },
+    "prisma/migrations/migration_lock.toml": {
+      "pending": 0,
+      "focus": 9021
+    },
+    "prisma/migrations/20260722084556_create_users_table/migration.sql": {
+      "pending": 0,
+      "focus": 32913
+    },
+    "src/lib/db.ts": {
+      "pending": 2549,
+      "focus": 69748
+    },
+    "prisma.config.d.ts": {
+      "pending": 0,
+      "focus": 12146
+    },
+    "prisma.config.js": {
+      "pending": 0,
+      "focus": 15362
+    },
+    "prisma.config.js.map": {
+      "pending": 0,
+      "focus": 3421
+    },
+    "prisma.config.ts": {
+      "pending": 0,
+      "focus": 20888
+    },
+    "src/generated/prisma/models/User.ts": {
+      "pending": 502,
+      "focus": 34666
     }
   }
 }
