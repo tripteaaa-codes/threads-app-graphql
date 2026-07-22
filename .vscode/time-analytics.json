@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "project": {
+    "totalFocusTime": 274694,
+    "totalActiveTime": 1112
+  },
+  "files": {
+    "docker-compose.yml": {
+      "pending": 1112,
+      "focus": 368931
+    }
+  }
+}
