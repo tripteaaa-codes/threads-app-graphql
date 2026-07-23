@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "project": {
-    "totalFocusTime": 7696835,
-    "totalActiveTime": 462980
+    "totalFocusTime": 13162318,
+    "totalActiveTime": 1011480
   },
   "files": {
     "docker-compose.yml": {
@@ -15,15 +15,15 @@
     },
     "prisma/schema.prisma": {
       "pending": 138641,
-      "focus": 1261564
+      "focus": 1276300
     },
     ".env": {
       "pending": 20623,
       "focus": 238796
     },
     "src/index.ts": {
-      "pending": 290189,
-      "focus": 1313663
+      "pending": 316524,
+      "focus": 1545948
     },
     "tsconfig.json": {
       "pending": 3535,
@@ -39,7 +39,7 @@
     },
     "src/lib/db.ts": {
       "pending": 2549,
-      "focus": 69748
+      "focus": 98080
     },
     "prisma.config.d.ts": {
       "pending": 0,
@@ -60,6 +60,30 @@
     "src/generated/prisma/models/User.ts": {
       "pending": 502,
       "focus": 34666
+    },
+    "src/graphql/index.ts": {
+      "pending": 213254,
+      "focus": 1697065
+    },
+    "src/graphql/user/typedef.ts": {
+      "pending": 22272,
+      "focus": 73118
+    },
+    "src/graphql/user/queries.ts": {
+      "pending": 16526,
+      "focus": 42116
+    },
+    "src/graphql/user/mutations.ts": {
+      "pending": 103688,
+      "focus": 344505
+    },
+    "src/graphql/user/resolvers.ts": {
+      "pending": 69111,
+      "focus": 167107
+    },
+    "src/graphql/user/index.ts": {
+      "pending": 97314,
+      "focus": 773998
     }
   }
 }
